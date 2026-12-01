@@ -1,0 +1,9 @@
+# Ignore data files, logs, and credentials
+*.csv
+*.parquet
+*.snappy
+spark-logs/
+athena-results/
+.aws/
+__pycache__/
+.env
